@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - MI AL ISTIQOMAH</title>
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-color: #f4f4f4; 
+        }
+
+        /* --- Navbar (Header) Styling --- */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #3b8398; /* Biru-Hijau */
+            color: white;
+            padding: 10px 20px;
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo {
+            width: 50px; 
+            height: 50px; 
+            margin-right: 15px;
+            overflow: hidden;
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+        
+        .logo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .address p {
+            margin: 0;
+            font-size: 12px;
+        }
+        
+        .address .school-name {
+            font-size: 16px; 
+            font-weight: bold; 
+            margin-bottom: 3px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+            font-size: 14px;
+            text-transform: uppercase;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: #d1d1d1;
+        }
+        
+        /* Highlight link aktif */
+        .nav-links a.active {
+            font-weight: bold;
+            text-decoration: underline;
+        }
+
+        /* --- Content Styling for Contact Page --- */
+        .content-contact {
+            background-color: #e5e0d9; /* Warna krem/coklat muda */
+            padding: 40px;
+            min-height: calc(100vh - 70px); 
+        }
+        
+        .contact-box {
+            background-color: white;
+            padding: 30px;
+            max-width: 900px;
+            margin: 30px auto;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+        }
+
+        .contact-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #3b8398;
+            padding-bottom: 10px;
+        }
+
+        .main-contact-info {
+            margin-bottom: 50px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+            font-size: 16px;
+            color: #555;
+        }
+
+        .contact-icon {
+            font-size: 20px;
+            color: #3b8398; /* Warna ikon */
+            margin-right: 15px;
+            width: 25px;
+            text-align: center;
+        }
+        
+        .contact-item a {
+            color: #3b8398;
+            text-decoration: none;
+        }
+
+        /* --- Social Media and Footer Contact Section --- */
+        .footer-contact-grid {
+            display: flex;
+            justify-content: space-between;
+            padding-top: 30px;
+            border-top: 1px solid #eee;
+            gap: 20px;
+        }
+        
+        .social-media-section, .contact-detail-section {
+            width: 48%;
+        }
+
+        .section-subtitle {
+            font-size: 18px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 15px;
+        }
+
+        .social-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+            font-size: 16px;
+            color: #555;
+        }
+        
+        .social-icon {
+            font-size: 18px;
+            color: #3b8398;
+            margin-right: 10px;
+            width: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo-section">
+            <div class="logo">
+                <img src="logo sekolah.png" alt="Logo Sekolah"> 
+            </div>
+            <div class="address">
+                <p class="school-name">MI AL ISTIQOMAH</p>
+                <p>Jl. Mangga Raya Nomor 1B</p>
+            </div>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html">HOME</a>
+            <a href="about us.html">ABOUT US</a> 
+            <a href="visi dan misi.html">VISI & MISI</a>
+            <a href="contact.html" class="active">CONTACT</a>
+        </nav>
+    </header>
+
+    <main class="content-contact">
+        
+        <div class="contact-box">
+            
+            <h2 class="contact-title">Kantor Pusat Yayasan Pendidikan Insan Istiqomah</h2> 
+            
+            <div class="main-contact-info">
+                <div class="contact-item">
+                    <span class="contact-icon">&#9906;</span> 
+                    <p>Jl. Sawo Raya No. 1B, RT. 004 / RW. 004, Kel. Cibodasari, Kec. Cibodas, Kota Tangerang, Banten 15810</p>
+                </div>
+                
+                <div class="contact-item">
+                    <span class="contact-icon">&#9742;</span> 
+                    <p>(021) 553 8227</p>
+                </div>
+                
+                <div class="contact-item">
+                    <span class="contact-icon">&#9993;</span> 
+                    <p><a href="mailto:info@istiqomah.sch.id">info@istiqomah.sch.id</a></p>
+                </div>
+                
+                <div class="contact-item">
+                    <span class="contact-icon">📱</span> 
+                    <p>istiqomah_sch</p>
+                </div>
+            </div>
+            
+            <div class="footer-contact-grid">
+                
+                <div class="social-media-section">
+                    <h3 class="section-subtitle">Social Media</h3>
+                    
+                    <div class="social-item">
+                        <span class="social-icon">📷</span>
+                        <p>instagram_sch</p>
+                    </div>
+                    
+                    <div class="social-item">
+                        <span class="social-icon">▶️</span>
+                        <p>Isqom TV</p>
+                    </div>
+                    
+                    <div class="social-item">
+                        <span class="social-icon">📘</span>
+                        <p>Istiqomah Islamic School</p>
+                    </div>
+                </div>
+                
+                <div class="contact-detail-section">
+                    <h3 class="section-subtitle">Contact</h3>
+                    
+                    <p style="margin-bottom: 10px; line-height: 1.5;">
+                        Jl. Sawo Raya No.1B Kec. Cibodas Kel. Cibodasari Kota Tangerang Banten 15810
+                    </p>
+                    <p style="margin-bottom: 5px;">
+                        Tlp: (021) 553 8227
+                    </p>
+                    <p>
+                        Email: <a href="mailto:info@istiqomah.sch.id">info@istiqomah.sch.id</a>
+                    </p>
+                </div>
+            </div>
+            
+        </div>
+    </main>
+</body>
+</html>

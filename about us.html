@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - MI AL ISTIQOMAH</title>
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-color: #f4f4f4; 
+        }
+
+        /* --- Navbar (Header) Styling (Reused from Index) --- */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #3b8398; /* Biru-Hijau */
+            color: white;
+            padding: 10px 20px;
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo {
+            width: 50px; 
+            height: 50px; 
+            margin-right: 15px;
+            overflow: hidden;
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+        
+        .logo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .address p {
+            margin: 0;
+            font-size: 12px;
+        }
+        
+        .address .school-name {
+            font-size: 16px; 
+            font-weight: bold; 
+            margin-bottom: 3px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+            font-size: 14px;
+            text-transform: uppercase;
+            transition: color 0.3s;
+        }
+        
+        .nav-links a:hover {
+            color: #d1d1d1;
+        }
+        
+        /* Highlight link aktif */
+        .nav-links a.active {
+            font-weight: bold;
+            text-decoration: underline;
+        }
+
+        /* --- Content Styling for About Us --- */
+        .content-about {
+            background-color: #e5e0d9; /* Warna krem/coklat muda */
+            padding: 40px;
+            min-height: calc(100vh - 70px); 
+        }
+        
+        .about-box {
+            background-color: white;
+            padding: 30px;
+            max-width: 900px;
+            margin: 30px auto;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+        }
+
+        .section-title {
+            font-size: 28px;
+            font-weight: bold;
+            color: #a0522d;
+            text-align: center;
+            margin-bottom: 20px;
+            padding: 10px 0;
+            text-transform: uppercase;
+        }
+
+        .history-text {
+            font-size: 16px;
+            line-height: 1.8;
+            color: #333;
+            text-align: justify;
+            margin-bottom: 40px;
+        }
+
+        /* --- Styling untuk Kepala Sekolah --- */
+        .kepala-sekolah-section {
+            text-align: center;
+            padding: 30px 0 20px 0;
+            border-top: 1px solid #ccc;
+            margin-top: 20px;
+        }
+
+        .kepala-sekolah-img {
+            width: 150px; 
+            height: 200px; 
+            margin: 0 auto 15px auto;
+            overflow: hidden;
+            border-radius: 5px; 
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            display: block;
+        }
+
+        .kepala-sekolah-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .kepala-sekolah-nama {
+            font-size: 22px;
+            font-weight: bold;
+            color: #3b8398;
+            margin-bottom: 5px;
+        }
+
+        .kepala-sekolah-jabatan {
+            font-size: 16px;
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        .sambutan-container {
+            text-align: left;
+            padding: 0 10px;
+        }
+
+        .salam-pembuka {
+            font-size: 14px;
+            color: #333;
+            margin: 20px 0 10px 0;
+        }
+
+        .sambutan-text {
+            font-size: 16px;
+            line-height: 1.7;
+            color: #333;
+            text-align: justify;
+            margin-bottom: 15px;
+        }
+
+        /* --- Styling Tambahan untuk Ekstrakulikuler & Prestasi --- */
+        
+        .ekskul-prestasi-section {
+            padding-top: 50px;
+            text-align: center;
+            border-top: 1px solid #ccc;
+            margin-top: 40px;
+        }
+
+        .section-subheading {
+            font-size: 24px;
+            font-weight: bold;
+            color: #a0522d; 
+            margin-bottom: 15px;
+        }
+
+        .ekskul-list-container {
+            font-size: 18px;
+            color: #333;
+            margin-bottom: 40px;
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .ekskul-list-container span {
+            font-weight: bold;
+        }
+
+        .prestasi-list {
+            list-style: none;
+            padding: 0;
+            text-align: left;
+            max-width: 800px;
+            margin: 20px auto 0 auto;
+        }
+        
+        .prestasi-list li {
+            font-size: 16px;
+            line-height: 1.6;
+            color: #333;
+            margin-bottom: 10px;
+            padding-left: 20px;
+            position: relative;
+        }
+        
+        .prestasi-list li::before {
+            content: '•'; /* Menggunakan bullet dot (disk) */
+            position: absolute;
+            left: 0;
+            color: #3b8398;
+            font-weight: bold;
+            font-size: 1.2em;
+            top: -2px;
+        }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo-section">
+            <div class="logo">
+                <img src="logo sekolah.png" alt="Logo Sekolah"> 
+            </div>
+            <div class="address">
+                <p class="school-name">MI AL ISTIQOMAH</p>
+                <p>Jl. Mangga Raya Nomor 1B</p>
+            </div>
+        </div>
+        <nav class="nav-links">
+            <a href="index.html">HOME</a>
+            <a href="about us.html" class="active">ABOUT US</a> 
+            <a href="visi dan misi.html">VISI & MISI</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+    </header>
+
+    <main class="content-about">
+        
+        <div class="about-box">
+            
+            <h2 class="section-title">Sejarah MI Al Istiqomah</h2> 
+            <p class="history-text">
+                MI Al Istiqomah Kota Tangerang adalah Madrasah Ibtidaiyah yang berada dibawah naungan Kementerian Agama Kota Tangerang, 
+                dengan lokasi di kawasan yang cukup padat penduduk, berada di komplek perumahan nasional Satu Kota Tangerang. 
+                MI Al Istiqomah Cibodas Kota Tangerang cukup mudah dan strategis untuk dijangkau dari berbagai daerah di sekitar Cibodas, 
+                Karawaci dan daerah lain. MI Al Istiqomah adalah lembaga didirikan oleh Bp KH. Drs. Djabir Dadang MA, pada tahun 1986. 
+                Saat ini memiliki 386 Siswa kelas yang terbagi dalam 17 kelas (Rombel).
+            </p>
+            
+            <div class="kepala-sekolah-section">
+                
+                <div class="kepala-sekolah-img">
+                    <img src="kepala sekolah.png" alt="Foto Kepala Sekolah Aris Kurniawan"> 
+                </div>
+                
+                <p class="kepala-sekolah-nama">Aris Kurniawan, M.Pd</p>
+                <p class="kepala-sekolah-jabatan">Kepala Sekolah</p>
+
+                <div class="sambutan-container">
+                    <p class="salam-pembuka">Assalamu’alaikum Wr. Wb</p>
+                    <p class="sambutan-text">
+                        Alhamdulilllah, Hanya kepada Allah kami memuji, meminta pertolongan serta meminta ampunan dan kami berlindung kepada Allah dari setiap kesalah atas segala amal kami... (Lanjutan teks sambutan)...
+                    </p>
+                    <p class="sambutan-text">
+                        ...inti dasar dari pendidikan adalah semakin bertambahnya ilmu maka semakin dekat dan mengenal manusia itu sendiri kepada penciptanya yaitu Allah SWT, oleh karena itu MI Al Istiqomah sangatlah memegang teguh prinsip terhadap iman dan taqwa kepada Allah SWT. Seiring dengan perkembangan zaman kami akan tetap teguh dengan prinsip berpegang teguh terhadap Al-Quran dan Sunnah, semoga dengan jalan itulah MI Al Istiqomah Cibodas menjadi washilah untuk mengantarkan peserta didik untuk mendapat ridho Allah SWT.
+                    </p>
+                    <p class="sambutan-text" style="text-align: center;">Aammin Ya Rabbal ‘alamin Iyyakana’ budu waiyyakanasta’in</p>
+                    <p class="salam-pembuka" style="text-align: center; margin-top: 30px;">Bilahitaufik wal hidayah</p>
+                    <p class="salam-pembuka" style="text-align: center;">Wassalamu’alaikum Wr. Wb</p>
+                </div>
+            </div>
+            <div class="ekskul-prestasi-section">
+                
+                <h3 class="section-subheading">Ekstrakulikuler</h3>
+                <div class="ekskul-list-container">
+                    Wushu | Taekwondo | Futsal | Menggambar | Mewarnai | Menari
+                </div>
+
+                <h3 class="section-subheading">Ekstrakulikuler Berbayar</h3>
+                <div class="ekskul-list-container">
+                    Coding | Robotic | Panahan
+                </div>
+
+                <h3 class="section-subheading" style="margin-top: 50px;">Prestasi</h3>
+                
+                <ul class="prestasi-list">
+                    <li>Peraih medali Emas taekwondo Internasional Champion 2023 di bali</li>
+                    <li>Peraih medali perak taekwondo Internasional Champion 2023 di bali</li>
+                    <li>PanahPeraih medali emas kejuaran open turnamen gubernur tingkat Nasional di Jogyakarta 2023 an</li>
+                    <li>Juara 1 Wushu inti bayangan Invitation DKI Jakarta 2023 Taman mini square</li>
+                    <li>Juara 1 Wushu Wugames 23 tingkat nasional 2023</li>
+                    <li>Juara 1 taekwondo kejuaran nasional wilayah 3 piala gubernur 2023</li>
+                    <li>Juara 2 MHQ juz 30 tingkat kota Tangerang (SMP Muhammadiyah) 2024</li>
+                    <li>Peraih medali emas taekwondo pertandingan DISPORA Kota Tangerang Agustus 2024</li>
+                    <li>Peraih medali Golden Eagle Taekwondo Champions Grade C nasional Tangerang July 2024</li>
+                </ul>
+                
+            </div>
+            </div>
+    </main>
+</body>
+</html>
